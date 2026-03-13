@@ -1,0 +1,6 @@
+data/*_processed.csv
+data/sample/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+notebooks/catboost_info/
